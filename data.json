@@ -1,0 +1,11 @@
+{
+  "note": "Reference export from '10,000 Push-Up Challenge.xlsx'. The app uses the same numbers inlined in index.html (per-day baseline + monthly 2025 totals).",
+  "goal2026": 15000,
+  "goal2025": 10000,
+  "rate2026_per_day": 42,
+  "months": ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],
+  "y2026_baseline": [1302,1176,1302,1260,924,630,0,0,0,0,0,0],
+  "y2025": [930,750,930,900,930,840,750,930,900,810,750,730],
+  "total2026_baseline": 6594,
+  "total2025": 10150
+}
